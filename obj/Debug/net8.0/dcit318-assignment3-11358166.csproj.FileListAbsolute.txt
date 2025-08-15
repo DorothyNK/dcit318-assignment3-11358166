@@ -1,0 +1,14 @@
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\bin\Debug\net8.0\dcit318-assignment3-11358166.exe
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\bin\Debug\net8.0\dcit318-assignment3-11358166.deps.json
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\bin\Debug\net8.0\dcit318-assignment3-11358166.runtimeconfig.json
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\bin\Debug\net8.0\dcit318-assignment3-11358166.dll
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\bin\Debug\net8.0\dcit318-assignment3-11358166.pdb
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\obj\Debug\net8.0\dcit318-assignment3-11358166.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\obj\Debug\net8.0\dcit318-assignment3-11358166.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\obj\Debug\net8.0\dcit318-assignment3-11358166.AssemblyInfo.cs
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\obj\Debug\net8.0\dcit318-assignment3-11358166.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\obj\Debug\net8.0\dcit318-assignment3-11358166.dll
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\obj\Debug\net8.0\refint\dcit318-assignment3-11358166.dll
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\obj\Debug\net8.0\dcit318-assignment3-11358166.pdb
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\obj\Debug\net8.0\dcit318-assignment3-11358166.genruntimeconfig.cache
+C:\Users\Hp\Desktop\dcit318-assignment3-11358166\obj\Debug\net8.0\ref\dcit318-assignment3-11358166.dll

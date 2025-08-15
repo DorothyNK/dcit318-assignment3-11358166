@@ -1,0 +1,14 @@
+[
+  {
+    "Name": "Table",
+    "Quantity": 5
+  },
+  {
+    "Name": "Chair",
+    "Quantity": 10
+  },
+  {
+    "Name": "Fan",
+    "Quantity": 3
+  }
+]
